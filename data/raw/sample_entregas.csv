@@ -1,0 +1,6 @@
+id,endereco,lat,lon,demanda
+depot,"Av. Paulista, SP",-23.561414,-46.656059,0
+e01,"Pinheiros",-23.5679,-46.6904,2
+e02,"Vila Mariana",-23.5889,-46.6389,1
+e03,"Mooca",-23.5489,-46.5928,1
+e04,"Lapa",-23.5211,-46.7042,1

@@ -1,0 +1,7 @@
+# Python 3.11–3.13 (em 3.13 use versões recentes com wheels no Windows)
+ortools>=9.12,<10
+numpy>=2.1.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+fastapi>=0.111.0
+uvicorn>=0.30.0
