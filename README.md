@@ -1,14 +1,10 @@
-<<<<<<< HEAD
-# Otimiza-o-de-Rotas-Log-sticas-
-# Otimização de Rotas Logísticas com IA (FastAPI + OR-Tools)  Uma transportadora que desperdiça combustível não tem só um problema de custo — tem um problema de sobrevivência.  Rotas mal planejadas, frota subutilizada e entregas fora do prazo corroem a margem ao mesmo tempo. 
-=======
 # Otimização de Rotas Logísticas com IA (FastAPI + OR-Tools)
 
-Uma transportadora que desperdiça combustível não tem só um problema de custo — tem um problema de sobrevivência.
+Uma transportadora que desperdiça combustível não tem só um problema de custo, tem um problema de sobrevivência.
 
 Rotas mal planejadas, frota subutilizada e entregas fora do prazo corroem a margem ao mesmo tempo. Este projeto nasceu exatamente dessa dor: **transformar dados de entregas em decisões automáticas** (agrupar por região e calcular rotas melhores).
 
-O “pulo do gato” aqui não é um algoritmo mágico: é a **combinação correta de técnicas conhecidas**, com uma API pronta para integração:
+O "pulo do gato" aqui não é um algoritmo mágico: é a **combinação correta de técnicas conhecidas**, com uma API pronta para integração:
 
 - **Clusterização geográfica** para dividir a operação em regiões (reduz o espaço de busca)
 - **Otimização de rotas** com OR-Tools: **TSP** (1 veículo) e **VRP** (frota + capacidade)
@@ -20,7 +16,7 @@ Você envia um conjunto de entregas (lat/lon + demanda) e recebe:
 - **Clusters** para dividir a operação por região
 - **Rotas** otimizadas (TSP) ou por frota (VRP com capacidade)
 
-**Nota importante**: o custo atual é **Haversine (metros, “linha reta”)** — ótimo para prototipagem. No roadmap está a evolução para **malha viária real (OSRM/Google Maps)**.
+**Nota importante**: o custo atual é **Haversine (metros, "linha reta")**, ótimo para prototipagem. No roadmap está a evolução para **malha viária real (OSRM/Google Maps)**.
 
 ## O problema (em 30s)
 
@@ -151,9 +147,8 @@ Transportadoras e operações com frota perdem margem com rotas mal planejadas. 
 ## Fontes de dados (opcional)
 
 - [Logistics Performance Index (Banco Mundial)](https://lpi.worldbank.org/)
-- [SIDRA — IBGE](https://sidra.ibge.gov.br/) (formato do CSV do SIDRA pode exigir ajuste em `carregar_sidra`)
+- [SIDRA/IBGE](https://sidra.ibge.gov.br/) (formato do CSV do SIDRA pode exigir ajuste em `carregar_sidra`)
 
 ## Licença
 
 MIT
->>>>>>> 5a75e07 (feat: API de otimização de rotas (TSP/VRP) com CI, Docker e testes)
